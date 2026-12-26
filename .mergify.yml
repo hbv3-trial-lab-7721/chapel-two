@@ -1,0 +1,5 @@
+queue_rules:
+  - name: default
+    batch_size: 2
+    batch_max_wait_time: 30 seconds
+    merge_method: merge
